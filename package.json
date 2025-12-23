@@ -1,0 +1,12 @@
+{
+  "name": "coffee-pwa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Coffee PWA (static site) for KP 2.12",
+  "scripts": {
+    "start": "serve -l 5500 ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
